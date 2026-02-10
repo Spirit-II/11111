@@ -1,0 +1,21 @@
+﻿  audit_14_03_25.cpp
+C:\Users\New\source\repos\audit_14_03_25\audit_14_03_25.cpp(93,27): error C2374: v: переопределение; множественная инициализация
+      C:\Users\New\source\repos\audit_14_03_25\audit_14_03_25.cpp(91,27):
+       см. объявление "v"
+  
+C:\Users\New\source\repos\audit_14_03_25\audit_14_03_25.cpp(95,27): error C2374: v: переопределение; множественная инициализация
+      C:\Users\New\source\repos\audit_14_03_25\audit_14_03_25.cpp(91,27):
+       см. объявление "v"
+  
+C:\Users\New\source\repos\audit_14_03_25\audit_14_03_25.cpp(93,5): error C2360: пропуск инициализации "v" из-за метки "case"
+      C:\Users\New\source\repos\audit_14_03_25\audit_14_03_25.cpp(91,27):
+       см. объявление "v"
+  
+C:\Users\New\source\repos\audit_14_03_25\audit_14_03_25.cpp(95,5): error C2360: пропуск инициализации "v" из-за метки "case"
+      C:\Users\New\source\repos\audit_14_03_25\audit_14_03_25.cpp(93,27):
+       см. объявление "v"
+  
+C:\Users\New\source\repos\audit_14_03_25\audit_14_03_25.cpp(97,5): error C2361: пропуск инициализации "v" из-за метки "default"
+      C:\Users\New\source\repos\audit_14_03_25\audit_14_03_25.cpp(95,27):
+       см. объявление "v"
+  
